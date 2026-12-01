@@ -27,3 +27,5 @@ foo-*.tar
 
 **/input/*.txt
 !**/input/*.example.txt
+
+.DS_Store
